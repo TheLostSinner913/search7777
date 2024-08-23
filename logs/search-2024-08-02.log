@@ -1,0 +1,1263 @@
+2024-08-02 15:34:56.366 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 19216 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 15:34:56.370 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 15:34:57.110 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 15:34:57.111 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 15:34:57.134 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2024-08-02 15:34:57.588 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 15:34:57.596 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 15:34:57.597 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 15:34:57.597 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 15:34:57.692 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 15:34:57.692 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1288 ms
+2024-08-02 15:34:57.852 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 15:34:57.931 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 15:34:58.300 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 15:34:58.331 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 15:34:58.344 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 15:34:58.354 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 15:34:58.369 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 15:34:58.699 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 15:34:58.734 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 15:34:58.734 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 15:35:00.392 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 15:35:00.397 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 15:35:00.399 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 15:35:00.399 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 15:35:00.399 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 15:35:00.399 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@163e8949
+2024-08-02 15:35:01.577 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 15:35:01.619 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 15:35:02.236 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 15:35:02.982 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 15:35:03.485 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 15:35:03.650 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 15:35:03.658 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 15:35:03.901 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 15:35:03.986 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 15:35:03.993 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 15:35:05.579 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 15:35:06.282 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#3a861417:0/SimpleConnection@1bbc1b90 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 53373]
+2024-08-02 15:35:08.375 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-02 15:35:09.032 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-08-02 15:35:09.355 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-08-02 15:35:09.355 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-02 15:35:09.516 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-02 15:35:09.674 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2024-08-02 15:35:09.991 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-02 15:35:10.006 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 13.976 seconds (JVM running for 15.056)
+2024-08-02 15:35:10.254 [RMI TCP Connection(5)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-02 15:35:10.254 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-02 15:35:10.255 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-08-02 15:35:10.731 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-02 15:35:10.902 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#77eb607e:0/SimpleConnection@17c9bab1 [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 53381]
+2024-08-02 15:35:13.866 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 15:35:14.240 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 15:35:14.411 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 15:35:14.945 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 15:35:15.116 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 15:35:15.587 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 15:35:15.587 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 15:35:16.836 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 15:35:16.837 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 15:35:16.837 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 15:35:16.839 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 15:35:16.841 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 15:35:16.849 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2024-08-02 16:41:34.517 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 2124 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 16:41:34.519 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 16:41:35.223 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 16:41:35.224 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 16:41:35.244 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2024-08-02 16:41:35.662 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 16:41:35.670 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:41:35.671 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 16:41:35.672 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 16:41:35.759 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 16:41:35.759 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1206 ms
+2024-08-02 16:41:35.912 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 16:41:35.985 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 16:41:36.345 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 16:41:36.377 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 16:41:36.388 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 16:41:36.397 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 16:41:36.413 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 16:41:36.722 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 16:41:36.750 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 16:41:36.750 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 16:41:38.331 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 16:41:38.335 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 16:41:38.340 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 16:41:38.340 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 16:41:38.340 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 16:41:38.340 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@54c11750
+2024-08-02 16:41:39.389 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 16:41:39.458 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:41:39.458 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:41:39.459 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:41:39.939 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 16:41:40.645 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:41:41.264 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:41:41.535 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 16:41:41.622 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:41:41.628 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 16:41:43.142 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 16:41:43.795 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#36df4c26:0/SimpleConnection@8636cf4 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 61516]
+2024-08-02 16:41:45.507 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Failed to declare queue: openOrCloseMonitorQueue
+2024-08-02 16:41:45.511 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Queue declaration failed; retries left=3
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[openOrCloseMonitorQueue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:743)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:620)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:607)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1348)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1193)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1012)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:46)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1157)
+	at com.sun.proxy.$Proxy132.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:721)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666)
+	... 1 common frames omitted
+2024-08-02 16:41:50.826 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Failed to declare queue: openOrCloseMonitorQueue
+2024-08-02 16:41:50.827 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Queue declaration failed; retries left=2
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[openOrCloseMonitorQueue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:743)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:620)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:607)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1348)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1193)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1012)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:46)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1157)
+	at com.sun.proxy.$Proxy132.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:721)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666)
+	... 1 common frames omitted
+2024-08-02 16:41:56.146 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Failed to declare queue: openOrCloseMonitorQueue
+2024-08-02 16:41:56.148 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Queue declaration failed; retries left=1
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[openOrCloseMonitorQueue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:743)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:620)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:607)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1348)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1193)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1012)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:46)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1157)
+	at com.sun.proxy.$Proxy132.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:721)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666)
+	... 1 common frames omitted
+2024-08-02 16:42:01.466 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.BlockingQueueConsumer - Failed to declare queue: openOrCloseMonitorQueue
+2024-08-02 16:42:01.467 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] ERROR o.s.a.r.l.SimpleMessageListenerContainer - Consumer threw missing queues exception, fatal=true
+org.springframework.amqp.rabbit.listener.QueuesNotAvailableException: Cannot prepare queue for listener. Either the queue doesn't exist or the broker will not allow us to use it.
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.handleDeclarationException(BlockingQueueConsumer.java:693)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:627)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:607)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1348)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1193)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[openOrCloseMonitorQueue]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:743)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:620)
+	... 4 common frames omitted
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129)
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1012)
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:46)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1157)
+	at com.sun.proxy.$Proxy132.queueDeclarePassive(Unknown Source)
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:721)
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66)
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36)
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502)
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293)
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141)
+	... 14 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'openOrCloseMonitorQueue' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517)
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341)
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182)
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114)
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739)
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47)
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666)
+	... 1 common frames omitted
+2024-08-02 16:42:01.469 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'org.springframework.amqp.rabbit.config.internalRabbitListenerEndpointRegistry'; nested exception is org.springframework.amqp.AmqpIllegalStateException: Fatal exception on listener startup
+2024-08-02 16:42:01.622 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] ERROR o.s.a.r.l.SimpleMessageListenerContainer - Stopping container from aborted consumer
+2024-08-02 16:42:01.622 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:42:01.622 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:42:01.624 [main] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:42:01.776 [main] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:42:01.930 [main] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:42:02.314 [main] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:42:03.178 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 16:42:03.178 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 16:42:03.178 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 16:42:03.178 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 16:42:03.179 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 16:42:03.183 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2024-08-02 16:42:42.949 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 15808 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 16:42:42.951 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 16:42:43.620 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 16:42:43.621 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 16:42:43.645 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2024-08-02 16:42:44.053 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 16:42:44.059 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:42:44.059 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 16:42:44.060 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 16:42:44.152 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 16:42:44.152 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1171 ms
+2024-08-02 16:42:44.290 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 16:42:44.351 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 16:42:44.743 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 16:42:44.778 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 16:42:44.790 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 16:42:44.802 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 16:42:44.815 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 16:42:45.120 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 16:42:45.151 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 16:42:45.151 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 16:42:46.773 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 16:42:46.777 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 16:42:46.778 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 16:42:46.778 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 16:42:46.778 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 16:42:46.779 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@42107318
+2024-08-02 16:42:47.812 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:42:47.812 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:42:47.826 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 16:42:48.340 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 16:42:48.862 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:42:49.219 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:42:49.664 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:42:49.923 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 16:42:50.008 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:42:50.014 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 16:42:51.574 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 16:42:52.204 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#7e77678c:0/SimpleConnection@632b96b8 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 61904]
+2024-08-02 16:42:54.062 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-02 16:42:54.711 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-08-02 16:42:55.024 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-08-02 16:42:55.024 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-02 16:42:55.181 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-02 16:42:55.337 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2024-08-02 16:42:55.645 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-02 16:42:55.660 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 12.998 seconds (JVM running for 13.956)
+2024-08-02 16:42:55.896 [RMI TCP Connection(4)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-02 16:42:55.896 [RMI TCP Connection(4)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-02 16:42:55.897 [RMI TCP Connection(4)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-08-02 16:42:56.049 [RMI TCP Connection(3)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-02 16:42:56.153 [RMI TCP Connection(3)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#77ea960f:0/SimpleConnection@54052f3a [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 61915]
+2024-08-02 16:43:00.272 [MaerskSpeedSearchScheduler_Worker-1] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:03.512 [MaerskSpeedSearchScheduler_Worker-2] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:06.790 [MaerskSpeedSearchScheduler_Worker-3] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:10.100 [MaerskSpeedSearchScheduler_Worker-4] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:13.397 [MaerskSpeedSearchScheduler_Worker-5] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:16.672 [MaerskSpeedSearchScheduler_Worker-6] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:19.943 [MaerskSpeedSearchScheduler_Worker-7] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:23.220 [MaerskSpeedSearchScheduler_Worker-8] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:26.498 [MaerskSpeedSearchScheduler_Worker-9] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:29.764 [MaerskSpeedSearchScheduler_Worker-10] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:33.032 [MaerskSpeedSearchScheduler_Worker-11] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:36.339 [MaerskSpeedSearchScheduler_Worker-12] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:39.612 [MaerskSpeedSearchScheduler_Worker-13] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:42.884 [MaerskSpeedSearchScheduler_Worker-14] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:46.162 [MaerskSpeedSearchScheduler_Worker-15] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:49.440 [MaerskSpeedSearchScheduler_Worker-16] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:43:58.372 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_false_3
+2024-08-02 16:44:11.264 [MaerskSpeedSearchScheduler_Worker-17] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:04.571 [MaerskSpeedSearchScheduler_Worker-18] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:07.059 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:45:07.297 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:45:07.451 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:45:08.226 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:45:08.382 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:45:08.662 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:45:08.662 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 16:45:09.711 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 16:45:09.713 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 16:45:09.714 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 16:45:09.716 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 16:45:09.717 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 16:45:09.722 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2024-08-02 16:45:14.553 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 26080 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 16:45:14.556 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 16:45:15.287 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 16:45:15.289 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 16:45:15.312 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2024-08-02 16:45:15.744 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 16:45:15.781 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:45:15.782 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 16:45:15.782 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 16:45:15.843 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 16:45:15.843 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1246 ms
+2024-08-02 16:45:15.989 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 16:45:16.069 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 16:45:16.430 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 16:45:16.461 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 16:45:16.473 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 16:45:16.483 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 16:45:16.495 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 16:45:16.811 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 16:45:16.839 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 16:45:16.839 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 16:45:18.467 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 16:45:18.471 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 16:45:18.473 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 16:45:18.473 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 16:45:18.473 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 16:45:18.473 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@b75b890
+2024-08-02 16:45:19.545 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 16:45:19.611 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:45:19.611 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:45:19.612 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:45:20.101 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 16:45:20.982 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:45:21.470 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:45:21.729 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 16:45:21.813 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:45:21.820 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 16:45:23.384 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 16:45:24.035 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#2ae3235e:0/SimpleConnection@63243c8f [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 62388]
+2024-08-02 16:45:25.957 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-02 16:45:26.606 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-08-02 16:45:26.765 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Handling 1 trigger(s) that missed their scheduled fire-time.
+2024-08-02 16:45:28.191 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-08-02 16:45:28.191 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-02 16:45:28.349 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-02 16:45:28.504 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2024-08-02 16:45:28.815 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-02 16:45:28.826 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 14.569 seconds (JVM running for 15.48)
+2024-08-02 16:45:29.182 [RMI TCP Connection(5)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-02 16:45:29.182 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-02 16:45:29.183 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-08-02 16:45:29.340 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-02 16:45:29.426 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#39afe59f:0/SimpleConnection@40fc237 [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 62396]
+2024-08-02 16:45:33.373 [MaerskSpeedSearchScheduler_Worker-1] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:36.611 [MaerskSpeedSearchScheduler_Worker-2] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:39.886 [MaerskSpeedSearchScheduler_Worker-3] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:44.417 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_false_3
+2024-08-02 16:45:44.967 [MaerskSpeedSearchScheduler_Worker-4] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:45:57.684 [MaerskSpeedSearchScheduler_Worker-5] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:46:08.566 [MaerskSpeedSearchScheduler_Worker-6] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:46:13.873 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 16:48:29.527 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:48:34.691 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  c.a.d.pool.DruidAbstractDataSource - discard long time none received connection. , jdbcUrl : jdbc:mysql://de-cdb-9itelusj.sql.tencentcdb.com:63992/jihe_prod?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8, version : 1.2.5, lastPacketReceivedIdleMillis : 139137
+2024-08-02 16:49:02.153 [scheduling-1] WARN  c.a.d.pool.DruidAbstractDataSource - discard long time none received connection. , jdbcUrl : jdbc:mysql://de-cdb-9itelusj.sql.tencentcdb.com:63992/jihe_prod?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8, version : 1.2.5, lastPacketReceivedIdleMillis : 173138
+2024-08-02 16:49:05.188 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 16:49:05.962 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:221)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:13.195 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:15.230 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:15.389 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:15.843 [MaerskSpeedSearchScheduler_Worker-7] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:17.141 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:17.300 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:18.734 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:18.893 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:19.097 [MaerskSpeedSearchScheduler_Worker-8] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:20.325 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:20.487 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:21.919 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:22.077 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:22.376 [MaerskSpeedSearchScheduler_Worker-9] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:23.503 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:23.661 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:25.088 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:25.248 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:49:25.644 [MaerskSpeedSearchScheduler_Worker-10] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:26.652 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] WARN  o.s.a.r.l.ConditionalRejectingErrorHandler - Execution of Rabbit message listener failed.
+org.springframework.amqp.rabbit.support.ListenerExecutionFailedException: Listener method 'public void com.maersk.rabbitMQ.SearchListener2.delMonitor(java.lang.String) throws org.quartz.SchedulerException' threw exception
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:252)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandlerAndProcessResult(MessagingMessageListenerAdapter.java:194)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.onMessage(MessagingMessageListenerAdapter.java:137)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doInvokeListener(AbstractMessageListenerContainer.java:1656)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.actualInvokeListener(AbstractMessageListenerContainer.java:1575)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.invokeListener(AbstractMessageListenerContainer.java:1563)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.doExecuteListener(AbstractMessageListenerContainer.java:1554)
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.executeListener(AbstractMessageListenerContainer.java:1498)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.doReceiveAndExecute(SimpleMessageListenerContainer.java:968)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.receiveAndExecute(SimpleMessageListenerContainer.java:914)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer.access$1600(SimpleMessageListenerContainer.java:83)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.mainLoop(SimpleMessageListenerContainer.java:1289)
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1195)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.RuntimeException: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:165)
+	at com.maersk.rabbitMQ.SearchListener2.delMonitor(SearchListener2.java:215)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:171)
+	at org.springframework.messaging.handler.invocation.InvocableHandlerMethod.invoke(InvocableHandlerMethod.java:120)
+	at org.springframework.amqp.rabbit.listener.adapter.HandlerAdapter.invoke(HandlerAdapter.java:68)
+	at org.springframework.amqp.rabbit.listener.adapter.MessagingMessageListenerAdapter.invokeHandler(MessagingMessageListenerAdapter.java:244)
+	... 13 common frames omitted
+Caused by: org.quartz.ObjectAlreadyExistsException: Unable to store Job : 'Maersk_76.76_CNTNG_CY_THLCH_CY_20GP_', because one already exists with this identification.
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJob(JobStoreSupport.java:1113)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$2.executeVoid(JobStoreSupport.java:1067)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3780)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport$VoidTransactionCallback.execute(JobStoreSupport.java:3778)
+	at org.quartz.impl.jdbcjobstore.JobStoreCMT.executeInLock(JobStoreCMT.java:245)
+	at org.quartz.impl.jdbcjobstore.JobStoreSupport.storeJobAndTrigger(JobStoreSupport.java:1063)
+	at org.quartz.core.QuartzScheduler.scheduleJob(QuartzScheduler.java:855)
+	at org.quartz.impl.StdScheduler.scheduleJob(StdScheduler.java:249)
+	at com.maersk.rabbitMQ.SearchListener2.createSpeedJob(SearchListener2.java:163)
+	... 22 common frames omitted
+2024-08-02 16:49:28.927 [MaerskSpeedSearchScheduler_Worker-11] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:32.197 [MaerskSpeedSearchScheduler_Worker-12] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:35.478 [MaerskSpeedSearchScheduler_Worker-13] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:38.759 [MaerskSpeedSearchScheduler_Worker-14] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:42.018 [MaerskSpeedSearchScheduler_Worker-15] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:45.297 [MaerskSpeedSearchScheduler_Worker-16] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:48.572 [MaerskSpeedSearchScheduler_Worker-17] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:50.958 [SpringApplicationShutdownHook] WARN  o.s.d.r.l.RedisMessageListenerContainer - Unable to unsubscribe from subscriptions
+io.lettuce.core.RedisException: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at io.lettuce.core.internal.Exceptions.bubble(Exceptions.java:83)
+	at io.lettuce.core.internal.Futures.awaitOrCancel(Futures.java:250)
+	at io.lettuce.core.FutureSyncInvocationHandler.handleInvocation(FutureSyncInvocationHandler.java:75)
+	at io.lettuce.core.internal.AbstractInvocationHandler.invoke(AbstractInvocationHandler.java:80)
+	at com.sun.proxy.$Proxy131.punsubscribe(Unknown Source)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doPUnsubscribe(LettuceSubscription.java:102)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doClose(LettuceSubscription.java:78)
+	at org.springframework.data.redis.connection.util.AbstractSubscription.close(AbstractSubscription.java:106)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer$SubscriptionTask.cancel(RedisMessageListenerContainer.java:866)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:225)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:183)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:234)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$300(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:373)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:206)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:129)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1067)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:172)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1021)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:131)
+	at java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:100)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:253)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:986)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2024-08-02 16:49:51.012 [lettuce-eventExecutorLoop-8-2] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /43.157.29.126:6379
+2024-08-02 16:49:51.118 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:49:51.520 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:49:51.678 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:49:51.697 [lettuce-nioEventLoop-19-3] INFO  i.l.c.protocol.ReconnectionHandler - Reconnected to 43.157.29.126:6379
+2024-08-02 16:49:51.836 [MaerskSpeedSearchScheduler_Worker-18] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:49:52.514 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:49:52.671 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 16:49:52.872 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 16:49:52.872 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 16:49:53.153 [scheduling-1] ERROR o.s.s.s.TaskUtils$LoggingErrorHandler - Unexpected error occurred in scheduled task
+org.mybatis.spring.MyBatisSystemException: nested exception is org.apache.ibatis.exceptions.PersistenceException: 
+### Error querying database.  Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+### The error may exist in com/maersk/mapper/MaerskMonitorStatusInfoMapper.java (best guess)
+### The error may involve com.maersk.mapper.MaerskMonitorStatusInfoMapper.selectList
+### The error occurred while executing a query
+### Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:96)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
+	at com.sun.proxy.$Proxy83.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:166)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:148)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89)
+	at com.sun.proxy.$Proxy84.selectList(Unknown Source)
+	at com.baomidou.mybatisplus.extension.service.IService.list(IService.java:279)
+	at com.baomidou.mybatisplus.extension.service.IService.list(IService.java:288)
+	at com.baomidou.mybatisplus.extension.service.IService$$FastClassBySpringCGLIB$$f8525d18.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:688)
+	at com.maersk.service.impl.MaerskMonitorStatusInfoServiceImpl$$EnhancerBySpringCGLIB$$a6703403.list(<generated>)
+	at com.maersk.UpdateMonitorStatus.syncJobKeysWithStatusInfo(UpdateMonitorStatus.java:123)
+	at sun.reflect.GeneratedMethodAccessor103.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:84)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at org.springframework.scheduling.concurrent.ReschedulingRunnable.run(ReschedulingRunnable.java:95)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:266)
+	at java.util.concurrent.FutureTask.run(FutureTask.java)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: org.apache.ibatis.exceptions.PersistenceException: 
+### Error querying database.  Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+### The error may exist in com/maersk/mapper/MaerskMonitorStatusInfoMapper.java (best guess)
+### The error may involve com.maersk.mapper.MaerskMonitorStatusInfoMapper.selectList
+### The error occurred while executing a query
+### Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.apache.ibatis.exceptions.ExceptionFactory.wrapException(ExceptionFactory.java:30)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:153)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:145)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:140)
+	at sun.reflect.GeneratedMethodAccessor98.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
+	... 28 common frames omitted
+Caused by: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:82)
+	at org.mybatis.spring.transaction.SpringManagedTransaction.openConnection(SpringManagedTransaction.java:80)
+	at org.mybatis.spring.transaction.SpringManagedTransaction.getConnection(SpringManagedTransaction.java:67)
+	at org.apache.ibatis.executor.BaseExecutor.getConnection(BaseExecutor.java:337)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:86)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:62)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:325)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:151)
+	... 34 common frames omitted
+Caused by: java.sql.SQLException: interrupt
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionInternal(DruidDataSource.java:1627)
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionDirect(DruidDataSource.java:1419)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:1399)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:1389)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:100)
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:158)
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:116)
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:79)
+	... 44 common frames omitted
+Caused by: java.lang.InterruptedException: null
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireInterruptibly(AbstractQueuedSynchronizer.java:1220)
+	at java.util.concurrent.locks.ReentrantLock.lockInterruptibly(ReentrantLock.java:335)
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionInternal(DruidDataSource.java:1624)
+	... 51 common frames omitted
+2024-08-02 16:49:53.915 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 16:49:53.915 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 16:49:53.915 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 16:49:53.918 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 16:49:53.921 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 16:49:53.923 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2024-08-02 16:58:21.267 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 4636 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 16:58:21.269 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 16:58:21.972 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 16:58:21.973 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 16:58:21.996 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2024-08-02 16:58:22.433 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 16:58:22.480 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:58:22.480 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 16:58:22.480 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 16:58:22.541 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 16:58:22.541 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1233 ms
+2024-08-02 16:58:22.688 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 16:58:22.768 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 16:58:23.249 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 16:58:23.284 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 16:58:23.304 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 16:58:23.320 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 16:58:23.333 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 16:58:23.774 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 16:58:23.804 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 16:58:23.804 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 16:58:25.456 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 16:58:25.459 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 16:58:25.460 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 16:58:25.461 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 16:58:25.461 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 16:58:25.461 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@7e18ced7
+2024-08-02 16:58:26.508 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 16:58:26.847 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:58:26.851 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:58:26.852 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 16:58:27.281 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 16:58:28.221 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:58:28.702 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 16:58:29.043 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 16:58:29.142 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 16:58:29.153 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 16:58:30.824 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 16:58:31.483 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#6e068ac9:0/SimpleConnection@5c215642 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 63789]
+2024-08-02 16:58:33.388 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-02 16:58:34.063 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-08-02 16:58:34.400 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-08-02 16:58:34.400 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-02 16:58:34.567 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-02 16:58:34.733 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 1 stale fired job entries.
+2024-08-02 16:58:35.066 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-02 16:58:35.079 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 14.116 seconds (JVM running for 15.001)
+2024-08-02 16:58:35.393 [RMI TCP Connection(5)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-02 16:58:35.393 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-02 16:58:35.394 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-08-02 16:58:35.772 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-02 16:58:35.866 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#208e5b23:0/SimpleConnection@4f883987 [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 63795]
+2024-08-02 16:58:50.561 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 16:58:53.114 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 16:58:54.789 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_2
+2024-08-02 16:58:56.327 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_4
+2024-08-02 16:58:57.152 [MaerskSpeedSearchScheduler_Worker-1] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:00.336 [MaerskSpeedSearchScheduler_Worker-2] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:03.527 [MaerskSpeedSearchScheduler_Worker-3] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:06.720 [MaerskSpeedSearchScheduler_Worker-4] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:09.906 [MaerskSpeedSearchScheduler_Worker-5] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:13.100 [MaerskSpeedSearchScheduler_Worker-6] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:16.324 [MaerskSpeedSearchScheduler_Worker-7] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:19.339 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_false_3
+2024-08-02 16:59:19.529 [MaerskSpeedSearchScheduler_Worker-8] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:22.726 [MaerskSpeedSearchScheduler_Worker-9] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:23.178 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 16:59:25.436 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_2
+2024-08-02 16:59:25.913 [MaerskSpeedSearchScheduler_Worker-10] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 16:59:27.860 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_4
+2024-08-02 17:03:33.426 [SpringApplicationShutdownHook] WARN  o.s.d.r.l.RedisMessageListenerContainer - Unable to unsubscribe from subscriptions
+io.lettuce.core.RedisException: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at io.lettuce.core.internal.Exceptions.bubble(Exceptions.java:83)
+	at io.lettuce.core.internal.Futures.awaitOrCancel(Futures.java:250)
+	at io.lettuce.core.FutureSyncInvocationHandler.handleInvocation(FutureSyncInvocationHandler.java:75)
+	at io.lettuce.core.internal.AbstractInvocationHandler.invoke(AbstractInvocationHandler.java:80)
+	at com.sun.proxy.$Proxy131.punsubscribe(Unknown Source)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doPUnsubscribe(LettuceSubscription.java:102)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doClose(LettuceSubscription.java:78)
+	at org.springframework.data.redis.connection.util.AbstractSubscription.close(AbstractSubscription.java:106)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer$SubscriptionTask.cancel(RedisMessageListenerContainer.java:866)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:225)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:183)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:234)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$300(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:373)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:206)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:129)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1067)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:172)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1021)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:131)
+	at java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:100)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:253)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:986)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2024-08-02 17:03:33.477 [lettuce-eventExecutorLoop-8-2] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /43.157.29.126:6379
+2024-08-02 17:03:33.586 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:03:34.075 [lettuce-nioEventLoop-19-3] INFO  i.l.c.protocol.ReconnectionHandler - Reconnected to 43.157.29.126:6379
+2024-08-02 17:03:34.380 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:03:34.537 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:03:35.377 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:03:35.534 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:03:36.216 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:03:36.216 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 17:03:37.663 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 17:03:37.664 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 17:03:37.664 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 17:03:37.666 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 17:03:37.667 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 17:03:37.675 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2024-08-02 17:13:09.325 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 25952 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-02 17:13:09.327 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-02 17:13:10.291 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-02 17:13:10.294 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-02 17:13:10.333 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2024-08-02 17:13:11.000 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-02 17:13:11.006 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-02 17:13:11.007 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-02 17:13:11.007 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-02 17:13:11.099 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-02 17:13:11.099 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1735 ms
+2024-08-02 17:13:11.259 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-02 17:13:11.335 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-02 17:13:11.705 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-02 17:13:11.738 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-02 17:13:11.749 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-02 17:13:11.762 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-02 17:13:11.773 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-02 17:13:12.094 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-02 17:13:12.122 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-02 17:13:12.122 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-02 17:13:13.942 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-02 17:13:13.944 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-02 17:13:13.944 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-02 17:13:13.944 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-02 17:13:13.944 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-02 17:13:13.944 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@25e8e59
+2024-08-02 17:13:15.108 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-02 17:13:15.139 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 17:13:15.139 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 17:13:15.140 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-02 17:13:15.689 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-02 17:13:16.565 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 17:13:17.071 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-02 17:13:17.404 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-02 17:13:17.500 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-02 17:13:17.506 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-02 17:13:19.131 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-02 17:13:19.775 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#388f1258:0/SimpleConnection@6c1a63f7 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 65417]
+2024-08-02 17:13:21.668 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-02 17:13:22.383 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-08-02 17:13:22.733 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-08-02 17:13:22.733 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-02 17:13:22.906 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-02 17:13:23.079 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2024-08-02 17:13:23.424 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-02 17:13:23.438 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 14.439 seconds (JVM running for 15.549)
+2024-08-02 17:13:23.643 [RMI TCP Connection(5)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-02 17:13:23.643 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-02 17:13:23.645 [RMI TCP Connection(5)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2024-08-02 17:13:23.796 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-02 17:13:23.889 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#846b47:0/SimpleConnection@ff86a30 [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 65425]
+2024-08-02 17:15:43.056 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_true_3
+2024-08-02 17:15:46.000 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 17:15:47.546 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_2
+2024-08-02 17:15:49.090 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 新增任务:76_CNTNG_CY_THLCH_CY_20GP_4
+2024-08-02 17:15:50.317 [MaerskSpeedSearchScheduler_Worker-1] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:15:53.923 [MaerskSpeedSearchScheduler_Worker-2] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:15:57.561 [MaerskSpeedSearchScheduler_Worker-3] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:01.213 [MaerskSpeedSearchScheduler_Worker-4] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:04.864 [MaerskSpeedSearchScheduler_Worker-5] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:08.487 [MaerskSpeedSearchScheduler_Worker-6] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:12.120 [MaerskSpeedSearchScheduler_Worker-7] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:15.755 [MaerskSpeedSearchScheduler_Worker-8] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:19.372 [MaerskSpeedSearchScheduler_Worker-9] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:23.035 [MaerskSpeedSearchScheduler_Worker-10] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:26.668 [MaerskSpeedSearchScheduler_Worker-11] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:30.287 [MaerskSpeedSearchScheduler_Worker-12] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:33.941 [MaerskSpeedSearchScheduler_Worker-13] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:37.568 [MaerskSpeedSearchScheduler_Worker-14] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:41.204 [MaerskSpeedSearchScheduler_Worker-15] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:44.833 [MaerskSpeedSearchScheduler_Worker-16] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:48.466 [MaerskSpeedSearchScheduler_Worker-17] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:52.096 [MaerskSpeedSearchScheduler_Worker-18] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:55.753 [MaerskSpeedSearchScheduler_Worker-19] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:16:59.395 [MaerskSpeedSearchScheduler_Worker-20] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:03.022 [MaerskSpeedSearchScheduler_Worker-21] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:06.651 [MaerskSpeedSearchScheduler_Worker-22] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:10.302 [MaerskSpeedSearchScheduler_Worker-23] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:13.919 [MaerskSpeedSearchScheduler_Worker-24] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:24.065 [QuartzScheduler_MaerskSpeedSearchScheduler-NON_CLUSTERED_MisfireHandler] INFO  o.s.s.quartz.LocalDataSourceJobStore - Handling 3 trigger(s) that missed their scheduled fire-time.
+2024-08-02 17:17:32.048 [MaerskSpeedSearchScheduler_Worker-25] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:35.335 [MaerskSpeedSearchScheduler_Worker-26] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:39.379 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_null_2
+2024-08-02 17:17:47.650 [MaerskSpeedSearchScheduler_Worker-27] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:17:58.322 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 修改频率
+2024-08-02 17:18:03.477 [MaerskSpeedSearchScheduler_Worker-28] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:04.083 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 修改任务频率成功: 76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 17:18:06.113 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 修改任务频率成功: 76_CNTNG_CY_THLCH_CY_20GP_2
+2024-08-02 17:18:06.758 [MaerskSpeedSearchScheduler_Worker-29] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:08.448 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 修改任务频率成功: 76_CNTNG_CY_THLCH_CY_20GP_4
+2024-08-02 17:18:13.597 [MaerskSpeedSearchScheduler_Worker-30] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:16.870 [MaerskSpeedSearchScheduler_Worker-31] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:20.156 [MaerskSpeedSearchScheduler_Worker-32] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:22.777 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - MaerskBookListener2接收到消息：76_5_false_3
+2024-08-02 17:18:25.297 [MaerskSpeedSearchScheduler_Worker-33] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 账号池耗尽当天次数
+2024-08-02 17:18:25.866 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_0
+2024-08-02 17:18:27.975 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_2
+2024-08-02 17:18:30.089 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  com.maersk.rabbitMQ.SearchListener2 - 定时任务删除成功76_CNTNG_CY_THLCH_CY_20GP_4
+2024-08-02 17:20:41.465 [SpringApplicationShutdownHook] WARN  o.s.d.r.l.RedisMessageListenerContainer - Unable to unsubscribe from subscriptions
+io.lettuce.core.RedisException: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at io.lettuce.core.internal.Exceptions.bubble(Exceptions.java:83)
+	at io.lettuce.core.internal.Futures.awaitOrCancel(Futures.java:250)
+	at io.lettuce.core.FutureSyncInvocationHandler.handleInvocation(FutureSyncInvocationHandler.java:75)
+	at io.lettuce.core.internal.AbstractInvocationHandler.invoke(AbstractInvocationHandler.java:80)
+	at com.sun.proxy.$Proxy131.punsubscribe(Unknown Source)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doPUnsubscribe(LettuceSubscription.java:102)
+	at org.springframework.data.redis.connection.lettuce.LettuceSubscription.doClose(LettuceSubscription.java:78)
+	at org.springframework.data.redis.connection.util.AbstractSubscription.close(AbstractSubscription.java:106)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer$SubscriptionTask.cancel(RedisMessageListenerContainer.java:866)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:225)
+	at org.springframework.data.redis.listener.RedisMessageListenerContainer.stop(RedisMessageListenerContainer.java:183)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStop(DefaultLifecycleProcessor.java:234)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$300(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.stop(DefaultLifecycleProcessor.java:373)
+	at org.springframework.context.support.DefaultLifecycleProcessor.stopBeans(DefaultLifecycleProcessor.java:206)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onClose(DefaultLifecycleProcessor.java:129)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1067)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.doClose(ServletWebServerApplicationContext.java:172)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1021)
+	at org.springframework.boot.SpringApplicationShutdownHook.closeAndWait(SpringApplicationShutdownHook.java:131)
+	at java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.boot.SpringApplicationShutdownHook.run(SpringApplicationShutdownHook.java:100)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:253)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:986)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	... 1 common frames omitted
+2024-08-02 17:20:41.470 [lettuce-eventExecutorLoop-8-2] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /43.157.29.126:6379
+2024-08-02 17:20:41.626 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:20:41.786 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:20:41.941 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:20:42.083 [lettuce-nioEventLoop-19-3] INFO  i.l.c.protocol.ReconnectionHandler - Reconnected to 43.157.29.126:6379
+2024-08-02 17:20:42.097 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:20:42.252 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-02 17:20:43.065 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-02 17:20:43.065 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 17:20:44.291 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-02 17:20:44.291 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-02 17:20:44.291 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-02 17:20:44.293 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-02 17:20:44.296 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-02 17:20:44.303 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

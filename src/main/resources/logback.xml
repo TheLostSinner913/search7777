@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- 定义一个控制台 appender -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- 定义日志输出格式 -->
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 定义一个文件 appender，用于将日志写入文件 -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <!-- 日志文件的存储路径 -->
+        <file>logs/myapp.log</file>
+        <!-- 日志文件回滚策略 -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <!-- 日志文件名称格式，每天回滚 -->
+            <fileNamePattern>logs/search-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <!-- 保留日志文件的最大历史记录为 30 天 -->
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <!-- 定义日志输出格式 -->
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 定义日志级别，此处为根级别 -->
+    <root level="INFO">
+        <!-- 将日志同时输出到控制台和文件 -->
+        <appender-ref ref="STDOUT" />
+        <appender-ref ref="FILE" />
+    </root>
+
+    <!-- 以下是针对特定包或类的日志级别定义 -->
+    <!-- 例如，将 org.springframework 包的日志级别设置为 WARN -->
+    <logger name="org.springframework" level="INFO" />
+
+    <!-- 例如，将 com.example.myapp 包的日志级别设置为 DEBUG -->
+    <logger name="com.example.myapp" level="INFO" />
+
+</configuration>

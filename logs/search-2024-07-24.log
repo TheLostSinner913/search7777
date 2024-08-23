@@ -1,0 +1,150 @@
+2024-07-24 17:30:32.892 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 1524 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-07-24 17:30:32.894 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-07-24 17:30:33.516 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-07-24 17:30:33.518 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-07-24 17:30:33.536 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+2024-07-24 17:30:33.917 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-07-24 17:30:33.953 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-07-24 17:30:33.953 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-07-24 17:30:33.953 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-07-24 17:30:34.001 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-07-24 17:30:34.002 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1075 ms
+2024-07-24 17:30:34.137 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-07-24 17:30:34.202 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-07-24 17:30:34.514 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-07-24 17:30:34.542 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-07-24 17:30:34.560 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-07-24 17:30:34.576 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-07-24 17:30:34.587 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-07-24 17:30:34.954 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-07-24 17:30:34.982 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-07-24 17:30:34.982 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-07-24 17:30:36.608 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-07-24 17:30:36.612 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-07-24 17:30:36.613 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-07-24 17:30:36.613 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-07-24 17:30:36.613 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-07-24 17:30:36.613 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@54f2df29
+2024-07-24 17:30:37.866 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-07-24 17:30:38.163 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-07-24 17:30:38.163 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-07-24 17:30:38.163 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-07-24 17:30:38.327 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-07-24 17:30:39.177 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-07-24 17:30:39.727 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-07-24 17:30:39.960 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-07-24 17:30:40.030 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-07-24 17:30:40.036 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-07-24 17:30:41.669 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: [43.157.29.126:5672]
+2024-07-24 17:30:42.348 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#ba562e0:0/SimpleConnection@7fe0ca60 [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 64646]
+2024-07-24 17:30:43.726 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-07-24 17:30:44.355 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 0 triggers from 'acquired' / 'blocked' state.
+2024-07-24 17:30:44.664 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 0 jobs that were in-progress at the time of the last shut-down.
+2024-07-24 17:30:44.664 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-07-24 17:30:44.817 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-07-24 17:30:44.971 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 stale fired job entries.
+2024-07-24 17:30:45.277 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-07-24 17:30:45.290 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 12.726 seconds (JVM running for 13.562)
+2024-07-24 17:30:45.541 [RMI TCP Connection(7)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-07-24 17:30:45.541 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-07-24 17:30:45.542 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-07-24 17:30:48.382 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-07-24 17:30:49.277 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-07-24 17:30:49.443 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-07-24 17:30:49.918 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-07-24 17:30:49.918 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-07-24 17:30:50.159 [scheduling-1] ERROR o.s.s.s.TaskUtils$LoggingErrorHandler - Unexpected error occurred in scheduled task
+org.mybatis.spring.MyBatisSystemException: nested exception is org.apache.ibatis.exceptions.PersistenceException: 
+### Error querying database.  Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+### The error may exist in com/maersk/mapper/MaerskMonitorStatusInfoMapper.java (best guess)
+### The error may involve com.maersk.mapper.MaerskMonitorStatusInfoMapper.selectList
+### The error occurred while executing a query
+### Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:96)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
+	at com.sun.proxy.$Proxy84.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.executeForMany(MybatisMapperMethod.java:166)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:77)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:148)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:89)
+	at com.sun.proxy.$Proxy85.selectList(Unknown Source)
+	at com.baomidou.mybatisplus.extension.service.IService.list(IService.java:279)
+	at com.baomidou.mybatisplus.extension.service.IService.list(IService.java:288)
+	at com.baomidou.mybatisplus.extension.service.IService$$FastClassBySpringCGLIB$$f8525d18.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:688)
+	at com.maersk.service.impl.MaerskMonitorStatusInfoServiceImpl$$EnhancerBySpringCGLIB$$fe46dbac.list(<generated>)
+	at com.maersk.UpdateMonitorStatus.syncJobKeysWithStatusInfo(UpdateMonitorStatus.java:123)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:84)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at org.springframework.scheduling.concurrent.ReschedulingRunnable.run(ReschedulingRunnable.java:95)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:266)
+	at java.util.concurrent.FutureTask.run(FutureTask.java)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: org.apache.ibatis.exceptions.PersistenceException: 
+### Error querying database.  Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+### The error may exist in com/maersk/mapper/MaerskMonitorStatusInfoMapper.java (best guess)
+### The error may involve com.maersk.mapper.MaerskMonitorStatusInfoMapper.selectList
+### The error occurred while executing a query
+### Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.apache.ibatis.exceptions.ExceptionFactory.wrapException(ExceptionFactory.java:30)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:153)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:145)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:140)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
+	... 29 common frames omitted
+Caused by: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection; nested exception is java.sql.SQLException: interrupt
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:82)
+	at org.mybatis.spring.transaction.SpringManagedTransaction.openConnection(SpringManagedTransaction.java:80)
+	at org.mybatis.spring.transaction.SpringManagedTransaction.getConnection(SpringManagedTransaction.java:67)
+	at org.apache.ibatis.executor.BaseExecutor.getConnection(BaseExecutor.java:337)
+	at org.apache.ibatis.executor.SimpleExecutor.prepareStatement(SimpleExecutor.java:86)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:62)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:325)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:151)
+	... 36 common frames omitted
+Caused by: java.sql.SQLException: interrupt
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionInternal(DruidDataSource.java:1627)
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionDirect(DruidDataSource.java:1419)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:1399)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:1389)
+	at com.alibaba.druid.pool.DruidDataSource.getConnection(DruidDataSource.java:100)
+	at org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:158)
+	at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:116)
+	at org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:79)
+	... 46 common frames omitted
+Caused by: java.lang.InterruptedException: null
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireInterruptibly(AbstractQueuedSynchronizer.java:1220)
+	at java.util.concurrent.locks.ReentrantLock.lockInterruptibly(ReentrantLock.java:335)
+	at com.alibaba.druid.pool.DruidDataSource.getConnectionInternal(DruidDataSource.java:1624)
+	... 53 common frames omitted
+2024-07-24 17:30:51.120 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-07-24 17:30:51.120 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-07-24 17:30:51.121 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-07-24 17:30:51.121 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-07-24 17:30:51.122 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-07-24 17:30:51.126 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

@@ -1,0 +1,52 @@
+#配置mq
+server:
+  port: 7777
+spring:
+  resources:
+    static-locations: classpath:/static/
+  mail:
+    host: smtp.feishu.cn
+    username: monitor@spotallkinds.com
+    password: I4HeX55UhdyAKroh
+    port: 465
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            enable: true
+            trust: smtp.feishu.cn
+  profiles:
+    active: dev
+  logging:
+    level:
+      com.xuncang: info
+      org.springframework: warn
+    #datasource2:
+    # url: jdbc:mysql://sh-cdb-blzfrsx8.sql.tencentcdb.com:63562/jihe_test?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
+    #username: jihe
+    # password: Just4swiftbooking$
+    #driver-class-name: com.mysql.cj.jdbc.Driver
+  #quartz配置
+  quartz:
+    job-store-type: jdbc
+    jdbc:
+      initialize-schema: never
+    properties:
+      org:
+        quartz:
+          scheduler:
+            skipUpdateCheck: true
+            instanceId: AUTO
+            instanceName: MaerskSpeedSearchScheduler
+          jobStore:
+            class: org.quartz.impl.jdbcjobstore.JobStoreTX
+            driverDelegateClass: org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+            clusterCheckinInterval: 20000
+          threadPool:
+            class: org.quartz.simpl.SimpleThreadPool
+            threadCount: 500
+
