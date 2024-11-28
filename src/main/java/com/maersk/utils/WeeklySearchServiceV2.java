@@ -53,16 +53,16 @@ public class WeeklySearchServiceV2 {
             }
             etdEndDate = LocalDateTime.parse(etdEnd, formatter);
         }
-        //生成uid
-        String idValue = generateIdValue(week);
-        //安装akamai 和uid
-        String commandWithPlaceholders = replacePlaceholders(command, idValue, String.valueOf(week));
+
+        Map<String,String>hm = replacePlaceholders(command, String.valueOf(week));
+        String commandWithPlaceholders = hm.get("command");
+        String idValue = hm.get("id");
         //安装账密
         List<MaerskSearchAccounts2> accountList = maerskSearchAccounts2Service.list();
         Collections.shuffle(accountList);
         MaerskSearchAccounts2 maerskSearchAccounts2 = accountList.get(0);
         String commandAccount = replaceAccountPlaceholders(commandWithPlaceholders, maerskSearchAccounts2);
-        boolean isCommandSuccessful = executeCommandWithRetries(commandAccount, idValue, week);
+        boolean isCommandSuccessful = executeCommandWithRetries(commandAccount, week);
         if (isCommandSuccessful) {
             List<MaerskPriceDetails> maerskPriceDetailsList = getMaerskPriceDetailsList(idValue);
             return isWithinEtdRange(maerskPriceDetailsList, etdBeginDate, etdEndDate);
@@ -76,7 +76,10 @@ public class WeeklySearchServiceV2 {
         return LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss")) + "_week" + weekOffset;
     }
 
-    private String replacePlaceholders(String command, String idValue, String weekOffset) {
+    private Map<String,String> replacePlaceholders(String command, String weekOffset) {
+        Map<String,String>hm=new HashMap<>();
+        //生成uid
+        String idValue = generateIdValue(Integer.parseInt(weekOffset));
         Set<Object> keys = redisTemplate2.keys("AkamaiJava:*");
         Iterator<Object> iterator = null;
         if (keys != null) {
@@ -89,18 +92,21 @@ public class WeeklySearchServiceV2 {
         } else {
             log.info("akamai适配失败");
         }
-        return command.replace("{id}", idValue).replace("{weekOffset}", weekOffset);
+        hm.put("command",command.replace("{id}", idValue).replace("{weekOffset}", weekOffset));
+        hm.put("id",idValue);
+        return hm;
     }
 
     private String replaceAccountPlaceholders(String command, MaerskSearchAccounts2 account) {
         return command.replace("{account}", account.getUsername()).replace("{password}", account.getPassword());
     }
 
-    private boolean executeCommandWithRetries(String commandTemplate, String idValue, int weekOffset) {
+    private boolean executeCommandWithRetries(String commandTemplate, int weekOffset) {
         final int MAX_RETRIES = 3;
         String command;
         for (int attempt = 0; attempt < MAX_RETRIES; attempt++) {
-            command = replacePlaceholders(commandTemplate, idValue, String.valueOf(weekOffset));
+            Map<String, String> hm = replacePlaceholders(commandTemplate, String.valueOf(weekOffset));
+            command = hm.get("command");
             ProcessBuilder builder = new ProcessBuilder("bash", "-c", command);
             builder.redirectErrorStream(true);
             try {

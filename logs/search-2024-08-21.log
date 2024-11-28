@@ -1,0 +1,75 @@
+2024-08-21 11:19:08.737 [main] INFO  com.maersk.MaerskSearchApplication - Starting MaerskSearchApplication using Java 1.8.0_371 on DESKTOP-90576SM with PID 9364 (D:\LDQ\work\maersk_search\target\classes started by A in D:\LDQ\work\maersk_search)
+2024-08-21 11:19:08.747 [main] INFO  com.maersk.MaerskSearchApplication - The following profiles are active: dev
+2024-08-21 11:19:09.515 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2024-08-21 11:19:09.518 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-08-21 11:19:09.541 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2024-08-21 11:19:10.004 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 7777 (http)
+2024-08-21 11:19:10.011 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-7777"]
+2024-08-21 11:19:10.012 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2024-08-21 11:19:10.012 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.50]
+2024-08-21 11:19:10.108 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-08-21 11:19:10.109 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1328 ms
+2024-08-21 11:19:10.313 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2024-08-21 11:19:10.402 [main] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-08-21 11:19:12.224 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.MaerskUserOrders".
+2024-08-21 11:19:12.478 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPodParam".
+2024-08-21 11:19:12.502 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselMaerskPolParam".
+2024-08-21 11:19:12.521 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPodParam".
+2024-08-21 11:19:12.547 [main] WARN  c.b.m.core.metadata.TableInfoHelper - Can not find table primary key in Class: "com.maersk.domain.VesselPolParam".
+2024-08-21 11:19:12.965 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2024-08-21 11:19:12.999 [main] INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2024-08-21 11:19:12.999 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2024-08-21 11:19:14.964 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Using db table-based data access locking (synchronization).
+2024-08-21 11:19:14.965 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - JobStoreCMT initialized.
+2024-08-21 11:19:14.966 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'MaerskSpeedSearchScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 500 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is not clustered.
+
+2024-08-21 11:19:14.966 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'MaerskSpeedSearchScheduler' initialized from an externally provided properties instance.
+2024-08-21 11:19:14.966 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2024-08-21 11:19:14.966 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4b476233
+2024-08-21 11:19:16.137 [main] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates or check your Thymeleaf configuration)
+2024-08-21 11:19:16.240 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-21 11:19:16.240 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-21 11:19:16.240 [Finalizer] WARN  i.l.c.r.DefaultClientResources - io.lettuce.core.resource.DefaultClientResources was not shut down properly, shutdown() was not called before it's garbage-collected. Call shutdown() or shutdown(long,long,TimeUnit) 
+2024-08-21 11:19:16.680 [main] INFO  org.redisson.Version - Redisson 3.16.1
+2024-08-21 11:19:17.365 [redisson-netty-14-32] INFO  o.r.c.p.MasterPubSubConnectionPool - 1 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-21 11:19:17.892 [redisson-netty-14-19] INFO  o.r.c.pool.MasterConnectionPool - 24 connections initialized for 43.157.29.126/43.157.29.126:6379
+2024-08-21 11:19:18.267 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint(s) beneath base path '/actuator'
+2024-08-21 11:19:18.346 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-7777"]
+2024-08-21 11:19:18.352 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 7777 (http) with context path ''
+2024-08-21 11:19:19.888 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 43.157.29.126:5672
+2024-08-21 11:19:20.502 [main] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq1ConnectionFactory#4586a8aa:0/SimpleConnection@acb1c9c [delegate=amqp://quanji@43.157.29.126:5672/, localPort= 59318]
+2024-08-21 11:19:22.317 [main] INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2024-08-21 11:19:23.089 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Freed 1 triggers from 'acquired' / 'blocked' state.
+2024-08-21 11:19:23.657 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovering 1 jobs that were in-progress at the time of the last shut-down.
+2024-08-21 11:19:24.985 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Recovery complete.
+2024-08-21 11:19:25.174 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 0 'complete' triggers.
+2024-08-21 11:19:25.361 [main] INFO  o.s.s.quartz.LocalDataSourceJobStore - Removed 2 stale fired job entries.
+2024-08-21 11:19:25.738 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED started.
+2024-08-21 11:19:25.754 [main] INFO  com.maersk.MaerskSearchApplication - Started MaerskSearchApplication in 17.29 seconds (JVM running for 18.227)
+2024-08-21 11:19:26.316 [RMI TCP Connection(6)-192.168.18.97] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-08-21 11:19:26.316 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-08-21 11:19:26.317 [RMI TCP Connection(6)-192.168.18.97] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-08-21 11:19:26.465 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Attempting to connect to: 106.54.218.252:5672
+2024-08-21 11:19:26.565 [RMI TCP Connection(7)-192.168.18.97] INFO  o.s.a.r.c.CachingConnectionFactory - Created new connection: rabbitmq2ConnectionFactory#762da62b:0/SimpleConnection@325a08c5 [delegate=amqp://quanji@106.54.218.252:5672/, localPort= 59338]
+2024-08-21 11:19:32.225 [MaerskSpeedSearchScheduler_Worker-1] INFO  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 查询命令：cd /root/scripts/jihe-crawler-node && node src/crawler/msk/maersk_query.js --account=nbfy7 --password=Woshini88 --cargoWeight=8387 --departure='Xingang (Tianjin), China' --destination='Sydney (New South Wales), Australia' --containerType='40 Dry High' --isNOR=false --maerskServiceMode=CY --id=CNTNG_CY_AUSYD_CY_40HQ_2_1724210371596 --type=msk --pageSize=1 --day=2024-07-23 14:30:00 --Akamai1=591b8289-5ef6-43f1-b20c-e578f4c3d561 --weekOffset={weekOffset}
+2024-08-21 11:19:34.234 [MaerskSpeedSearchScheduler_Worker-1] WARN  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 查询结果未入库
+2024-08-21 11:19:34.234 [MaerskSpeedSearchScheduler_Worker-1] INFO  c.m.rabbitMQ.MaerskSpeedSearchJob2 - 本次查询数据整合完毕
+2024-08-21 11:19:34.671 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-21 11:19:35.307 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-21 11:19:35.458 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-21 11:19:35.955 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-21 11:19:36.105 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Waiting for workers to finish.
+2024-08-21 11:19:36.496 [SpringApplicationShutdownHook] INFO  o.s.a.r.l.SimpleMessageListenerContainer - Successfully waited for workers to finish.
+2024-08-21 11:19:36.499 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-21 11:19:37.701 [SpringApplicationShutdownHook] INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2024-08-21 11:19:37.701 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutting down.
+2024-08-21 11:19:37.702 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED paused.
+2024-08-21 11:19:37.703 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler MaerskSpeedSearchScheduler_$_NON_CLUSTERED shutdown complete.
+2024-08-21 11:19:37.704 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2024-08-21 11:19:37.711 [SpringApplicationShutdownHook] INFO  c.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

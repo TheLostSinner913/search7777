@@ -2,6 +2,7 @@ package com.maersk.rabbitMQ;
 
 import com.alibaba.fastjson.JSON;
 import com.maersk.domain.MonitorParams;
+import com.maersk.job.NewCoriIdJob;
 import com.maersk.service.impl.MaerskCrawlerResultServiceImpl;
 import com.maersk.service.impl.MaerskMonitorSpeedAccountsServiceImpl;
 import com.maersk.service.impl.VesselMaerskPodParamServiceImpl;
@@ -10,6 +11,7 @@ import com.maersk.utils.MyUtils;
 import com.maersk.utils.WeeklySearchService;
 import lombok.extern.slf4j.Slf4j;
 import org.quartz.*;
+import org.quartz.impl.matchers.GroupMatcher;
 import org.springframework.amqp.rabbit.annotation.RabbitListener;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
@@ -140,5 +142,58 @@ public class SearchListener {
         }
     }
 
+    @RabbitListener(queues = "coriIdQueue")
+    public void coridProduct(String message) throws SchedulerException {
+        System.out.println("corid生成:"+message);
+        String orderId = message.split("_")[0];
+        String addOrDel = message.split("_")[1];
+        boolean existCorid = isJobWithNamePresent(scheduler, orderId + "_corid", "Maersk2_Corid");
+        if (addOrDel.equals("2")){
+            scheduler.deleteJob(new JobKey(orderId + "_corid", "Maersk2_Corid"));
+            log.info("删除corid定时任务：{}", orderId);
+        }
+        else{
+            if (!existCorid){
+                JobDataMap jobDataMapId = new JobDataMap();
+                jobDataMapId.put("orderId", orderId);
+                JobDetail jobDetailId = JobBuilder.newJob(NewCoriIdJob.class)
+                        .withIdentity(orderId + "_corid", "Maersk2_Corid")
+                        .usingJobData(jobDataMapId)
+                        .requestRecovery(true)
+                        .build();
+                SimpleTrigger triggerId = TriggerBuilder.newTrigger()
+                        .withIdentity(message + "_corid", "Maersk2_Corid")
+                        .startNow()
+                        .withSchedule(SimpleScheduleBuilder.simpleSchedule()
+                                .withIntervalInSeconds(160)
+                                .repeatForever())
+                        .build();
+                scheduler.scheduleJob(jobDetailId, triggerId);
+                log.info("新增coriId定时任务：{}", message);
+            }
+        }
 
+    }
+    /**
+     * 判断是否有同样的定时任务
+     *
+     * @return void
+     * @author 刘东钦
+     * @create 2024/1/2,15:00
+     **/
+    private static boolean isJobWithNamePresent(Scheduler scheduler, String jobName, String jobGroup) throws SchedulerException {
+        // 获取所有任务
+        for (String groupName : scheduler.getJobGroupNames()) {
+            for (JobKey jobKey : scheduler.getJobKeys(GroupMatcher.jobGroupEquals(groupName))) {
+                String name = jobKey.getName();
+                String group = jobKey.getGroup();
+
+                // 检查任务名称和组
+                if (jobName.equalsIgnoreCase(name) && jobGroup.equalsIgnoreCase(group)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
 }

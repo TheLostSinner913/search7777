@@ -11,7 +11,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author LDQ
@@ -64,6 +64,8 @@ public class MaerskTeamOrders2 implements Serializable {
      * 是否甩柜
      */
     private Boolean surrender;
+    private Boolean forceSurrender;
+
 
     private String beginTime;
 

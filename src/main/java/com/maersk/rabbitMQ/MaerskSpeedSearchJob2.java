@@ -64,18 +64,20 @@ public class MaerskSpeedSearchJob2 implements Job {
 
     private static final Map<String, List<String>> emailMap = new HashMap<>();
     static {
-        emailMap.put("CNTNG", Collections.singletonList("zhangws@qdgenson.com"));
-        emailMap.put("CNTAO", Collections.singletonList("liyan@qdgenson.com"));
-        emailMap.put("CNNGB", Arrays.asList("willwang@qdgenson.com", "xueyan@nb-hj.com"));
-        emailMap.put("CNSHA", Collections.singletonList("1767922465@qq.com"));
-        emailMap.put("CNYTN", Collections.singletonList("xin.liu@qdgenson.com"));
+        emailMap.put("CNTNG", Arrays.asList("zhangws@qdgenson.com","an.kang@spotallkinds.com"));
+        emailMap.put("CNTAO", Arrays.asList("liyan@qdgenson.com","an.kang@spotallkinds.com"));
+        emailMap.put("CNNGB", Arrays.asList("willwang@qdgenson.com", "xueyan@nb-hj.com","an.kang@spotallkinds.com"));
+        emailMap.put("CNSHA", Arrays.asList("1767922465@qq.com","an.kang@spotallkinds.com"));
+        emailMap.put("CNYTN", Arrays.asList("xin.liu@qdgenson.com", "an.kang@spotallkinds.com"));
     }
 
     @Override
     public void execute(JobExecutionContext jobExecutionContext) throws JobExecutionException {
 
         JobDataMap jobDataMap = jobExecutionContext.getJobDetail().getJobDataMap();
-        int teamId = jobDataMap.getInt("teamId");
+        //todo 统一查询账号池
+        //int teamId = jobDataMap.getInt("teamId");
+        int teamId=74;
         String idPre = jobDataMap.getString("id");
         /*log.info("执行查询:{}",idPre);
         return;*/
@@ -117,11 +119,11 @@ public class MaerskSpeedSearchJob2 implements Job {
             log.info("akamai适配失败");
         }
         //本机执行脚本
-        log.info("查询命令：" + command);
+        //log.info("查询命令：" + command);
         try {
             executeCommand(command, username, teamId);
             doMonitor(id, polCode, podCode, cntrType, polMode, podMode, mainId, polMSK, podMSK, cntrTypeByMSK);
-            log.info("本次查询数据整合完毕");
+            //log.info("本次查询数据整合完毕");
         } catch (IOException e) {
             throw new RuntimeException(e);
         } catch (InterruptedException e) {
@@ -138,17 +140,17 @@ public class MaerskSpeedSearchJob2 implements Job {
         }
         List<MaerskCrawlerResult> maerskCrawlerResultList = maerskCrawlerResultService.list(Wrappers.<MaerskCrawlerResult>lambdaQuery().eq(MaerskCrawlerResult::getUid, id));
         if (maerskCrawlerResultList.isEmpty()) {
-            log.warn("查询结果未入库");
+            //log.warn("查询结果未入库");
             return;
         }
         MaerskCrawlerResult byTaskId = maerskCrawlerResultList.get(0);
         if (byTaskId == null) {
-            log.warn("查询没入库");
+            //log.warn("查询没入库");
             return;
         }
         String result = byTaskId.getResult();
         if (result == null) {
-            log.warn("查询结果为空");
+            //log.warn("查询结果为空");
             return;
         }
         List<MaerskMonitorDetails> maerskMonitorDetailsList = maerskMonitorDetailsService.list(Wrappers.<MaerskMonitorDetails>lambdaQuery().eq(MaerskMonitorDetails::getMainId, mainId));
@@ -164,7 +166,12 @@ public class MaerskSpeedSearchJob2 implements Job {
             return;
         }
         for (MaerskPriceDetails maerskPriceDetails : maerskPriceDetailsList) {
-            String ship = maerskPriceDetails.getShipInfo().getVesselName().trim() + "_" + maerskPriceDetails.getShipInfo().getVoyageNumber();
+            String vesselName = maerskPriceDetails.getShipInfo().getVesselName();
+            String voyageNumber = maerskPriceDetails.getShipInfo().getVoyageNumber();
+            String ship=null;
+            if (vesselName!=null&&voyageNumber!=null){
+                ship=vesselName.trim() + "_" + voyageNumber;
+            }
             String etdStr = maerskPriceDetails.getShipInfo().getFromLocationDate();
             String etdOnlyDay = etdStr.split(" ")[0];
             MonitorJson monitorJson = new MonitorJson();
@@ -177,7 +184,7 @@ public class MaerskSpeedSearchJob2 implements Job {
             monitorJson.setVesselVovage(ship);
             monitorJson.setCreateTime(LocalDateTime.now());
             monitorJson.setEtd(etdStr);
-            MonitorJson jsonDTO = monitorJsonService.getLastSearch(polCode, podCode, ship, cntrType);
+            MonitorJson jsonDTO = monitorJsonService.getLastSearch(polCode, podCode, ship, cntrType,etdStr);
             String emailTitle = polCode + "_" + podCode + "_" + cntrType + "(" + etdOnlyDay + "):$";
             updateMonitorDetails(ship, maerskMonitorDetailsList, mainId, 2, maerskPriceDetails, etdStr);
             List<MaerskTeamOrders2> list = maerskTeamOrders2Service.list(Wrappers.<MaerskTeamOrders2>lambdaQuery().eq(MaerskTeamOrders2::getPolCode, polCode).eq(MaerskTeamOrders2::getPodCode, podCode).eq(MaerskTeamOrders2::getVesselVoyage, ship).eq(MaerskTeamOrders2::getCntrType, cntrType).eq(MaerskTeamOrders2::getStatus, 1));
@@ -284,7 +291,7 @@ public class MaerskSpeedSearchJob2 implements Job {
             if (parts.length >= 2) {
                 fromLocationDate = parts[0] + " " + parts[1];
             } else {
-                log.warn("etdStr does not contain enough parts: {}", etdStr);
+                //log.warn("etdStr does not contain enough parts: {}", etdStr);
             }
         } else {
             log.warn("etdStr is null or empty");
@@ -295,11 +302,18 @@ public class MaerskSpeedSearchJob2 implements Job {
         for (MaerskPriceDetails.PriceInfo freight : paidWithFreight) {
             fee += Double.valueOf(freight.getAmountusd());
         }
+        if (fee == 0.0) {
+            //log.warn("价格为0");
+            return;
+        }
         feeInteger = (int) Math.ceil(fee);
         for (MaerskMonitorDetails details : maerskMonitorDetailsList) {
+            if (details.getVesselVoyage() == null||ship==null) {
+                continue;
+            }
             if (details.getVesselVoyage().equals(ship)) {
                 // Update time and price
-                log.info("{}更新监控价格:{}", ship, feeInteger);
+                //log.info("{}更新监控价格:{}", ship, feeInteger);
                 details.setUpdateTime(LocalDateTime.now());
                 details.setEtd(fromLocationDate);
                 details.setPrice(feeInteger); // Example price update logic
@@ -307,9 +321,9 @@ public class MaerskSpeedSearchJob2 implements Job {
                 break;
             }
         }
-        if (!found) {
+        if (!found&&feeInteger!=0) {
             // Add new entry
-            log.info("创建新监控:{},价格:{}", ship, feeInteger);
+            //log.info("创建新监控:{},价格:{}", ship, feeInteger);
             MaerskMonitorDetails newDetails = new MaerskMonitorDetails();
             newDetails.setVesselVoyage(ship);
             newDetails.setCreateTime(LocalDateTime.now());

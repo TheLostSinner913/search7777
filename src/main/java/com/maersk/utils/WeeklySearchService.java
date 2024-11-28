@@ -3,6 +3,7 @@ package com.maersk.utils;
 import com.alibaba.fastjson.JSON;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
 import com.maersk.domain.MaerskCrawlerResult;
+import com.maersk.domain.MaerskMonitorDetails;
 import com.maersk.domain.MaerskPriceDetails;
 import com.maersk.domain.MaerskSearchAccounts2;
 import com.maersk.service.impl.MaerskCrawlerResultServiceImpl;
@@ -26,6 +27,7 @@ public class WeeklySearchService {
 
     @Autowired
     private MaerskCrawlerResultServiceImpl maerskCrawlerResultService;
+
 
     @Autowired
     private MaerskMonitorSpeedAccountsServiceImpl maerskMonitorSpeedAccountsService;
@@ -133,12 +135,12 @@ public class WeeklySearchService {
 
     private Integer executeCommand(String commandTemplate, CountDownLatch latch, int weekOffset, String vesselName) {
         final int MAX_RETRIES = 3;
-        String command;
+        //String command;
         String idValue;
         for (int attempt = 0; attempt < MAX_RETRIES; attempt++) {
             idValue = generateIdValue(weekOffset);
-            command = replacePlaceholders(commandTemplate, idValue, String.valueOf(weekOffset));
-            ProcessBuilder builder = new ProcessBuilder("bash", "-c", command);
+            //command = replacePlaceholders(commandTemplate, idValue, String.valueOf(weekOffset));
+            ProcessBuilder builder = new ProcessBuilder("bash", "-c", commandTemplate);
             builder.redirectErrorStream(true);
             try {
                 Process process = builder.start();
@@ -189,9 +191,16 @@ public class WeeklySearchService {
     }
 
     public Integer selectShip(String vesselName, List<MaerskPriceDetails> maerskPriceDetailsList, String redisFlag, Integer weekOffSet) {
+        vesselName= vesselName.toLowerCase();
         for (MaerskPriceDetails maerskPriceDetails : maerskPriceDetailsList) {
-            String shipInfo = maerskPriceDetails.getShipInfo().getVesselName().trim() + "/" + maerskPriceDetails.getShipInfo().getVoyageNumber();
-            if (shipInfo.equals(vesselName)) {
+            String vesselName1 = maerskPriceDetails.getShipInfo().getVesselName();
+            if (vesselName1==null){
+                continue;
+            }
+            String shipInfo = maerskPriceDetails.getShipInfo().getVesselName().trim().toLowerCase() + "/" + maerskPriceDetails.getShipInfo().getVoyageNumber().toLowerCase();
+            log.info("数据:{}",shipInfo);
+            log.info("查询:{}",vesselName);
+            if (shipInfo.equalsIgnoreCase(vesselName.toLowerCase())) {
                 log.info("查询船舶：{}，weekOffset 判定为：{}", vesselName, weekOffSet);
                 return weekOffSet;
             }

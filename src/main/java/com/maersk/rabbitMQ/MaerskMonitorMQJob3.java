@@ -217,7 +217,7 @@ public class MaerskMonitorMQJob3 implements Job {
             maerskMonitorJson.setLeaveTime(etdStr);
             if ("NOT_ALLOWED".equals(maerskPriceDetails.getStatus())) {
                 redisTemplate3.delete(redisKey);
-                MaerskMonitorJsonDTO monitorJson = maerskMonitorJsonService.getLastSearch(pol, pod, ship, cntrType);
+                /*MaerskMonitorJsonDTO monitorJson = maerskMonitorJsonService.getLastSearch(pol, pod, ship, cntrType);
                 if (monitorJson == null) {
                     //首次无价格数据
                     maerskMonitorJson.setStatus(0);
@@ -232,7 +232,7 @@ public class MaerskMonitorMQJob3 implements Job {
                         maerskMonitorJson.setBaseOceanFeeAndCharges(0.0);
                         maerskMonitorJsonService.save(maerskMonitorJson);
                     }
-                }
+                }*/
             } else {
                 //放舱价格
                 MaerskMonitorJsonDTO monitorJson = maerskMonitorJsonService.getLastSearch(pol, pod, ship, cntrType);

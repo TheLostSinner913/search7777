@@ -1,12 +1,17 @@
 package com.maersk.config;
 
+import org.springframework.amqp.rabbit.config.RetryInterceptorBuilder;
 import org.springframework.amqp.rabbit.connection.CachingConnectionFactory;
 import org.springframework.amqp.rabbit.connection.ConnectionFactory;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
+import org.springframework.amqp.rabbit.retry.RejectAndDontRequeueRecoverer;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Primary;
+import org.springframework.retry.interceptor.RetryOperationsInterceptor;
+import org.springframework.retry.policy.SimpleRetryPolicy;
+import org.springframework.retry.support.RetryTemplate;
 
 @Configuration
 public class RabbitMQConfig {
@@ -40,5 +45,21 @@ public class RabbitMQConfig {
     @Bean(name = "rabbitTemplate2")
     public RabbitTemplate rabbitTemplate2(@Qualifier("rabbitmq2ConnectionFactory") ConnectionFactory connectionFactory) {
         return new RabbitTemplate(connectionFactory);
+    }
+    @Bean
+    public RetryTemplate retryTemplate() {
+        RetryTemplate retryTemplate = new RetryTemplate();
+        SimpleRetryPolicy retryPolicy = new SimpleRetryPolicy();
+        retryPolicy.setMaxAttempts(3); // 设置最大重试次数为3次
+        retryTemplate.setRetryPolicy(retryPolicy);
+        return retryTemplate;
+    }
+
+    @Bean
+    public RetryOperationsInterceptor retryOperationsInterceptor() {
+        return RetryInterceptorBuilder.stateless()
+                .retryOperations(retryTemplate())
+                .recoverer(new RejectAndDontRequeueRecoverer())
+                .build();
     }
 }
