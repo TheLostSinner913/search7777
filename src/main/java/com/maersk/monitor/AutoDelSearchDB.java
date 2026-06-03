@@ -11,7 +11,7 @@ public class AutoDelSearchDB {
     private JdbcTemplate jdbcTemplate;
 
     // 每日凌晨自动执行 delete from maersk_crawler_result
-    @Scheduled(cron = "0 0 0 * * ?")
+    //@Scheduled(cron = "0 0 0 * * ?")
     public void autoDelSearchDB() {
         jdbcTemplate.execute("DELETE FROM maersk_crawler_result");
         System.out.println("每日自动清理脚本爬虫库完毕");

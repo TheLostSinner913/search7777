@@ -4,4 +4,7 @@
     <select id="getEnName" resultType="com.maersk.domain.VesselMaerskPodParam" parameterType="java.lang.String">
         select * from vessel_maersk_pod_param where pod_code=#{podCoded};
     </select>
+    <select id="getCode" resultType="com.maersk.domain.VesselMaerskPodParam" parameterType="java.lang.String">
+        select * from vessel_maersk_pod_param where pod_name_en_cy_1=#{podName};
+    </select>
 </mapper>

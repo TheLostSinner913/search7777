@@ -24,40 +24,29 @@ public class MyUtils {
 
 
     // 创建一个静态的Map集合
-    private static final Map<String, String> POD_MAPPING = new HashMap<>();
+    private static final Map<String, String> TASK_MAPPING = new HashMap<>();
     private static final Map<String, String> POL_MAPPING = new HashMap<>();
+    private static final Map<String, String> POD_MAPPING = new HashMap<>();
     // 在静态代码块中初始化这个集合
-    /*static {
-        POD_MAPPING.put("INPAV", "INMUN");
-        POD_MAPPING.put("INICD", "INMUN");
-        POD_MAPPING.put("INCML", "INMUN");
-        POD_MAPPING.put("INSWA", "INMUN");
-        POD_MAPPING.put("INGGN", "INMUN");
-        POD_MAPPING.put("INSAA", "INMUN");
-        POD_MAPPING.put("INAMD", "INMUN");
-        POD_MAPPING.put("INPAN", "INMUN");
-        POD_MAPPING.put("INKUN", "INMUN");
-        POD_MAPPING.put("INPIL", "INMUN");
-        POD_MAPPING.put("INNAG", "INMUN");
-        POD_MAPPING.put("INLUH", "INMUN");
-        POD_MAPPING.put("INJAI", "INMUN");
-        POD_MAPPING.put("INDRI", "INMUN");
-        POD_MAPPING.put("INJDH", "INMUN");
-        POD_MAPPING.put("INMOR", "INMUN");
-        POD_MAPPING.put("INNSA", "INMUN");
-        POD_MAPPING.put("INVAD", "INMUN");
-        POD_MAPPING.put("IN002", "INMUN");
-        POD_MAPPING.put("INHYD", "INMUN");
-        POD_MAPPING.put("INKNU", "INMUN");
-        POD_MAPPING.put("INPIR", "INMUN");
-        POD_MAPPING.put("INBOK", "INMUN");
-        POD_MAPPING.put("INMPR", "INMUN");
-        POD_MAPPING.put("INMNP", "INMUN");
-        POD_MAPPING.put("INPGH", "INMUN");
-        POD_MAPPING.put("INFBD", "INMUN");
-        POD_MAPPING.put("INCHA", "INMUN");
-        POD_MAPPING.put("INMAA", "INMUN");
-    }*/
+    static {
+        TASK_MAPPING.put("20GP", "1");
+        TASK_MAPPING.put("40GP", "2");
+        TASK_MAPPING.put("40HQ", "3");
+        TASK_MAPPING.put("45HQ", "4");
+        TASK_MAPPING.put("CY", "1");
+        TASK_MAPPING.put("SD", "2");
+        TASK_MAPPING.put("Xingang (Tianjin), China","1");
+        TASK_MAPPING.put("Qingdao (Shandong), China","2");
+        TASK_MAPPING.put("Mundra (GUJARAT), India","3");
+        TASK_MAPPING.put("New Delhi (NCT OF DELHI), India","4");
+        TASK_MAPPING.put("Jawaharlal Nehru (MAHARASHTRA), India","5");
+        TASK_MAPPING.put("Hamburg (Hamburg), Germany","6");
+        TASK_MAPPING.put("Ningbo (Zhejiang), China","7");
+        TASK_MAPPING.put("Shanghai (Shanghai), China","8");
+        TASK_MAPPING.put("Dalian (Liaoning), China","9");
+        TASK_MAPPING.put("Visakhapatnam (Andhra Pradesh), India","10");
+        TASK_MAPPING.put("Pipavav (GUJARAT), India","11");
+    }
 
     /**
      * 将字符串小数类型的价格转化为int类型整数
@@ -248,6 +237,17 @@ public class MyUtils {
         // 如果找不到映射关系，就返回原值
         return mappedPod != null ? mappedPod : pod;
     }
+    public static String taskMapping(String pol,String pod,String sort,String cntrType){
+        String m1 = TASK_MAPPING.get(pol);
+        String m2 = TASK_MAPPING.get(pod);
+        String m3 = TASK_MAPPING.get(sort);
+        String m4 = TASK_MAPPING.get(cntrType);
+        if (m1!=null && m2!=null && m3!=null && m4!=null){
+            return m1+m2+m3+m4;
+        }else {
+            return null;
+        }
+    }
     public static String inlandPointMappingByPol(String pol) {
         // 从Map集合中获取映射关系
         String mappedPol = POL_MAPPING.get(pol);
@@ -326,6 +326,24 @@ public class MyUtils {
                 return "20 Reefer Standard";
             case "40RF":
                 return "40 Reefer High";
+            default:
+                return "Unknown";
+        }
+    }
+    public static String mapCntrTypeToJihe(String description) {
+        switch (description) {
+            case "20 Dry Standard":
+                return "20GP";
+            case "40 Dry Standard":
+                return "40GP";
+            case "40 Dry High":
+                return "40HQ";
+            case "45 Dry High":
+                return "45HQ";
+            case "20 Reefer Standard":
+                return "20RF";
+            case "40 Reefer High":
+                return "40RF";
             default:
                 return "Unknown";
         }

@@ -156,7 +156,7 @@ public class WeeklySearchService2 {
 
     private String replacePlaceholders(String command, String idValue, String weekOffset) {
         //安装akamai
-        Set<Object> keys = redisTemplate2.keys("AkamaiJava:*");
+/*        Set<Object> keys = redisTemplate2.keys("AkamaiJava:*");
         Iterator<Object> iterator = null;
         if (keys != null) {
             iterator = keys.iterator();
@@ -167,7 +167,7 @@ public class WeeklySearchService2 {
             redisTemplate2.delete(firstKey);
         } else {
             log.info("akamai适配失败");
-        }
+        }*/
         return command.replace("{id}", idValue).replace("{weekOffset}", weekOffset);
     }
 }

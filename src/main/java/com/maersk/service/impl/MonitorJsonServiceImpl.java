@@ -28,13 +28,14 @@ public class MonitorJsonServiceImpl extends ServiceImpl<MonitorJsonMapper, Monit
                     .orderByDesc(MonitorJson::getCreateTime)
                     .last("limit 1"));
         } else {
-            return baseMapper.selectOne(Wrappers.<MonitorJson>lambdaQuery()
+/*            return baseMapper.selectOne(Wrappers.<MonitorJson>lambdaQuery()
                     .eq(MonitorJson::getEtd, etd)
                     .eq(MonitorJson::getPolCode, polCode)
                     .eq(MonitorJson::getCntrType, cntrType)
                     .eq(MonitorJson::getPodCode, podCode)
                     .orderByDesc(MonitorJson::getCreateTime)
-                    .last("limit 1"));
+                    .last("limit 1"));*/
+            return null;
         }
     }
 }

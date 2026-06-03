@@ -11,7 +11,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author LDQ
@@ -43,6 +43,8 @@ public class MaerskSearchAccounts2 implements Serializable {
     private LocalDateTime updateTime;
 
     private String log;
+
+    private Boolean banStatus;
 
 
 }

@@ -95,16 +95,12 @@ public class WeeklySearchService {
     }
 
     private String replacePlaceholders(String command, String idValue, String weekOffset) {
-        //安装akamai
-        Set<Object> keys = redisTemplate2.keys("AkamaiJava:*");
-        Iterator<Object> iterator = null;
-        if (keys != null) {
-            iterator = keys.iterator();
-        }
-        if (keys != null && keys.size() >= 2) {
-            String firstKey = (String) iterator.next();
+        // 获取 AkamaiSearch 中 score 最低的一个 key
+        Set<Object> keys = redisTemplate2.opsForZSet().range("AkamaiSearch", 0, 0);
+        if (keys != null && !keys.isEmpty()) {
+            String firstKey = (String) keys.iterator().next();
             command = command.replace("{akamai1}", firstKey.split(":")[1]);
-            redisTemplate2.delete(firstKey);
+            redisTemplate2.opsForZSet().remove("AkamaiSearch", firstKey);
         } else {
             log.info("akamai适配失败");
         }

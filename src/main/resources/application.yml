@@ -56,7 +56,7 @@ powerjob:
     # akka 工作端口，可选，默认 27777
     akka-port: 27777
     # 接入应用名称，用于分组隔离，推荐填写本 Java 项目名称
-    app-name: search-coriId
+    app-name: Search-CoriId
     # 调度服务器地址，IP:Port 或域名，多值逗号分隔
     server-address: 43.157.29.126:7700
     # 通讯协议，4.3.0 开始支持 HTTP 和 AKKA 两种协议，官方推荐使用 HTTP 协议（注意 server 和 worker 都要开放相应端口）
@@ -68,8 +68,19 @@ powerjob:
     # 单个任务追加的工作流上下文最大长度，超过这个长度的会被直接丢弃，默认值 8192
     max-appended-wf-context-length: 8192
     # 同时运行的轻量级任务数量上限
-    max-lightweight-task-num: 2048
+    max-lightweight-task-num: 5000
     # 同时运行的重量级任务数量上限
-    max-heavy-task-num: 300
+    max-heavy-task-num: 5000
+    heartbeat-interval: 5000
+    # 最大线程数
+    threadPool:
+      threadCount: 5000  # 设置线程池的最大线程数
+    # 禁用在线日志功能
+    enable-test-mode: false
+    warn-enabled: false
+    system:
+      task-callback-timeout-ms: 10000
+      timing-deploy: false
+    oms-log-disable: true
 
 

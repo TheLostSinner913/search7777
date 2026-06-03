@@ -9,9 +9,12 @@ import java.util.List;
 @NoArgsConstructor
 @Data
 public class MaerskPriceDetails {
-
+    @JsonProperty("containerType")
+    private String containerType;
     @JsonProperty("status")
     private String status;
+    @JsonProperty("msg")
+    private Integer msg;
     @JsonProperty("priceInfo")
     private List<PriceInfo> priceInfo;
     @JsonProperty("maerskSpotFees")
@@ -38,6 +41,8 @@ public class MaerskPriceDetails {
         private String toLocation;
         @JsonProperty("toLocationSiteName")
         private String toLocationSiteName;
+        @JsonProperty("routeCode")
+        private String routeCode;
         @JsonProperty("routeScheduleInfo")
         private List<RouteScheduleInfo> routeScheduleInfo;
 

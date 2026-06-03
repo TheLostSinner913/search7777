@@ -11,7 +11,7 @@ import lombok.experimental.Accessors;
 
 /**
  * <p>
- * 
+ *
  * </p>
  *
  * @author LDQ
@@ -36,7 +36,13 @@ public class MonitorJson implements Serializable {
 
     private String podCode;
 
+    private String pol;
+    private String pod;
+
     private String vesselVovage;
+    private String vesselTwo;
+    private String vesselThree;
+    private Boolean firstMoney;
 
     private String cntrType;
 
@@ -49,6 +55,8 @@ public class MonitorJson implements Serializable {
     private Integer baseOceanFeeAndCharges;
 
     private LocalDateTime createTime;
+
+    private String priceOwner;
 
 
 }

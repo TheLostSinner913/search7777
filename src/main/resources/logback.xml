@@ -17,8 +17,8 @@
         <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
             <!-- 日志文件名称格式，每天回滚 -->
             <fileNamePattern>logs/search-%d{yyyy-MM-dd}.log</fileNamePattern>
-            <!-- 保留日志文件的最大历史记录为 30 天 -->
-            <maxHistory>30</maxHistory>
+            <!-- 保留日志文件的最大历史记录为 5 天 -->
+            <maxHistory>5</maxHistory>
         </rollingPolicy>
         <!-- 定义日志输出格式 -->
         <encoder>

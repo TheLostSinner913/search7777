@@ -32,4 +32,14 @@ public class VesselMaerskPodParamServiceImpl extends ServiceImpl<VesselMaerskPod
             return null;
         }
     }
+
+    public String getCode(String podName) {
+        VesselMaerskPodParam vesselMaerskPodParam = vesselMaerskPodParamMapper.getCode(podName);
+        if (vesselMaerskPodParam.getPodCode()!=null){
+            return vesselMaerskPodParam.getPodCode();
+        }else {
+            log.error("未找到目的港为{}的五字码",podName);
+            return null;
+        }
+    }
 }

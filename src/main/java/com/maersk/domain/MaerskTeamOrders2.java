@@ -98,5 +98,5 @@ public class MaerskTeamOrders2 implements Serializable {
 
     private Integer deleted;
 
-
+    private Integer groupId;
 }

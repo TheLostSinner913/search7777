@@ -15,4 +15,6 @@ import org.apache.ibatis.annotations.Param;
 public interface VesselMaerskPodParamMapper extends BaseMapper<VesselMaerskPodParam> {
 
     VesselMaerskPodParam getEnName(@Param("podCoded") String podCoded);
+
+    VesselMaerskPodParam getCode(String podName);
 }

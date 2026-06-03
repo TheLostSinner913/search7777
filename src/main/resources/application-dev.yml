@@ -1,9 +1,39 @@
 spring:
   datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://de-cdb-9itelusj.sql.tencentcdb.com:63992/jihe_prod?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
     username: jihe
-    password: Just4swiftbooking$
-    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: kMskVudNmEy5ze5glCUR
+
+    # ===== 以下是 Druid 的额外配置，需先引入相关依赖并开启 druid-spring-boot-starter =====
+    druid:
+      # 初始连接数
+      initial-size: 10
+      # 最小空闲连接数
+      min-idle: 10
+      # 最大活跃连接数
+      max-active: 150
+      # 申请连接时最大等待时间 (毫秒)
+      max-wait: 60000
+      # 配置间隔多久才进行一次检测，检测需要关闭的空闲连接 (毫秒)
+      time-between-eviction-runs-millis: 60000
+      # 配置一个连接在池中最小生存的时间 (毫秒)
+      min-evictable-idle-time-millis: 300000
+      # 用来检测连接是否有效的 SQL
+      validation-query: SELECT 1
+      # 建议配置为 true，不影响性能，并且保证安全性
+      test-while-idle: true
+      # 申请连接时执行 validationQuery 检测连接是否有效，开启会降低性能
+      test-on-borrow: false
+      # 归还连接时执行 validationQuery 检测连接是否有效，开启会降低性能
+      test-on-return: false
+
+      # 是否移除泄漏的连接
+      remove-abandoned: true
+      # 超过多长时间关闭空闲连接 (秒)
+      remove-abandoned-timeout: 180
+      # 打印日志
+      log-abandoned: true
   rabbitmq:
     host: 43.157.29.126
     port: 5672
@@ -12,7 +42,8 @@ spring:
     virtual-host: /
   redis:
     # 地址
-    host: 43.157.29.126
+    #host: 101.34.253.208
+    host: 172.28.16.14
     # 端口，默认为6379
     port: 6379
     # 数据库索引
@@ -20,6 +51,7 @@ spring:
       db2: 2
       db1: 1
       db3: 3
+      db4: 4
     # 密码
     password: just4swiftbooking
     # 连接超时时间
@@ -27,10 +59,14 @@ spring:
     lettuce:
       pool:
         # 连接池中的最小空闲连接
-        min-idle: 0
+        min-idle: 50
         # 连接池中的最大空闲连接
-        max-idle: 8
+        max-idle: 100
         # 连接池的最大数据库连接数
-        max-active: 20
+        max-active: 500
         # #连接池最大阻塞等待时间（使用负值表示没有限制）
         max-wait: -1ms
+akamai:
+  supplement:
+    await-minutes: 2
+    await-extra-seconds: 10

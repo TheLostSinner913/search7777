@@ -29,6 +29,9 @@ public class RedisConfig {
     @Value("${spring.redis.database.db3}")
     private int db3;
 
+    @Value("${spring.redis.database.db4}")
+    private int db4;
+
     @Bean
     @Primary
     @Qualifier("redisConnectionFactory2")
@@ -54,6 +57,16 @@ public class RedisConfig {
     public RedisConnectionFactory redisConnectionFactory3(RedisProperties redisProperties) {
         LettuceConnectionFactory lettuceConnectionFactory = new LettuceConnectionFactory(redisProperties.getHost(), redisProperties.getPort());
         lettuceConnectionFactory.setDatabase(db3);
+        lettuceConnectionFactory.setPassword(redisProperties.getPassword());
+        lettuceConnectionFactory.afterPropertiesSet();
+        return lettuceConnectionFactory;
+    }
+
+    @Bean
+    @Qualifier("redisConnectionFactory4")
+    public RedisConnectionFactory redisConnectionFactory4(RedisProperties redisProperties) {
+        LettuceConnectionFactory lettuceConnectionFactory = new LettuceConnectionFactory(redisProperties.getHost(), redisProperties.getPort());
+        lettuceConnectionFactory.setDatabase(db4);
         lettuceConnectionFactory.setPassword(redisProperties.getPassword());
         lettuceConnectionFactory.afterPropertiesSet();
         return lettuceConnectionFactory;
@@ -86,6 +99,18 @@ public class RedisConfig {
     @Bean
     @Qualifier("redisTemplate3")
     public RedisTemplate<Object, Object> redisTemplate3(@Qualifier("redisConnectionFactory3") RedisConnectionFactory redisConnectionFactory) {
+        RedisTemplate<Object, Object> template = new RedisTemplate<>();
+        template.setKeySerializer(new StringRedisSerializer());
+        template.setValueSerializer(new GenericJackson2JsonRedisSerializer());
+        template.setConnectionFactory(redisConnectionFactory);
+        template.setHashKeySerializer(new StringRedisSerializer());
+        template.setHashValueSerializer(new GenericJackson2JsonRedisSerializer());
+        return template;
+    }
+
+    @Bean
+    @Qualifier("redisTemplate4")
+    public RedisTemplate<Object, Object> redisTemplate4(@Qualifier("redisConnectionFactory4") RedisConnectionFactory redisConnectionFactory) {
         RedisTemplate<Object, Object> template = new RedisTemplate<>();
         template.setKeySerializer(new StringRedisSerializer());
         template.setValueSerializer(new GenericJackson2JsonRedisSerializer());

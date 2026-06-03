@@ -1,0 +1,14 @@
+{
+  "email": "test@example.com",
+  "pol": "CNSHA",
+  "pod": "USNYC",
+  "boxCount": "2",
+  "cntrType": "20GP",
+  "account": "testAccount",
+  "price": "1500",
+  "det": "7",
+  "etd": "2025-08-20",
+  "bn": "TEST123456",
+  "shipName": "TEST VESSEL",
+  "costumerNumber": "CUST001"
+}

@@ -35,6 +35,8 @@ public class WeeklySearchServiceV2 {
     @Qualifier("redisTemplate2")
     private RedisTemplate<Object, Object> redisTemplate2;
 
+
+
     public Boolean testWeeklyOfSearch(String command, String etdBegin, String etdEnd, int week) {
         //统一转化etd 时间格式
         LocalDateTime etdBeginDate = null;
@@ -80,15 +82,12 @@ public class WeeklySearchServiceV2 {
         Map<String,String>hm=new HashMap<>();
         //生成uid
         String idValue = generateIdValue(Integer.parseInt(weekOffset));
-        Set<Object> keys = redisTemplate2.keys("AkamaiJava:*");
-        Iterator<Object> iterator = null;
-        if (keys != null) {
-            iterator = keys.iterator();
-        }
-        if (keys != null && keys.size() >= 2) {
-            String firstKey = (String) iterator.next();
-            command = command.replace("{akamai1}", firstKey.split(":")[1]);
-            redisTemplate2.delete(firstKey);
+        // 获取 AkamaiSearch 中 score 最低的一个 key
+        Set<Object> keys = redisTemplate2.opsForZSet().range("AkamaiSearch", 0, 0);
+        if (keys != null && !keys.isEmpty()) {
+            String firstKey = (String) keys.iterator().next();
+            command = command.replace("{akamai1}", firstKey );
+            redisTemplate2.opsForZSet().remove("AkamaiSearch", firstKey);
         } else {
             log.info("akamai适配失败");
         }
